@@ -9,7 +9,7 @@
         2048
       ],
       "source_cover": "book01/images-print/cover-front.png",
-      "source_cover_sha256": "49fff0801a048ac68b5128fc747b3f829a72cbd3bb40abcb3c6e8eb2ba4dde1b"
+      "source_cover_sha256": "81a192239c8e0a8c079b86970b6f08cfcfc45638981b5cbea95cfd7ea7b03306"
     },
     {
       "number": 2,
@@ -19,7 +19,7 @@
         2048
       ],
       "source_cover": "book02/images-print/cover-front.png",
-      "source_cover_sha256": "9033fdcd86b71bbb78a6c39e407ead91382695facee00ddbece3e5a27a13c99b"
+      "source_cover_sha256": "faddda360c1942ea2886aaf3f64fa3824091ae21c11cfd411761b0f6c282ad8d"
     },
     {
       "number": 3,
@@ -29,7 +29,7 @@
         2048
       ],
       "source_cover": "book03/images-print/cover-front.png",
-      "source_cover_sha256": "6ad1fb14a445c98a857a084c4e5a9af6dab57570f97921da456f5f3bff4cf7eb"
+      "source_cover_sha256": "3eb8f39d1f6d54e327002986d3e48c905f5590059a08910c35f0db07ed7b1cf2"
     },
     {
       "number": 4,
@@ -39,7 +39,7 @@
         2048
       ],
       "source_cover": "book04/images-print/cover-front.png",
-      "source_cover_sha256": "be315cd0ca48a936fcfd8b0cd868dd1615a286507e2969cde8aa69ae95c6bdd9"
+      "source_cover_sha256": "837ede22a3b35135f9f31975234150e6ad7b41a609ff426d1258a2032672535c"
     },
     {
       "number": 5,
@@ -49,7 +49,7 @@
         2048
       ],
       "source_cover": "book05/images-print/cover-front.png",
-      "source_cover_sha256": "7c7f6fc3982ccf9ef771127a522c48e08d7654031c4e2ad2f877b9e2712cea0d"
+      "source_cover_sha256": "7761f7faa43f0a2a0f52eb0e77ba1374868cd3e85650eb76f05dde9266f0f1c6"
     },
     {
       "number": 6,
@@ -59,7 +59,7 @@
         2048
       ],
       "source_cover": "book06/images-print/cover-front.png",
-      "source_cover_sha256": "562b8b447fa6c9dd3a9e2e084fbd4524bc4be59a50734c7ef45feba16a3e648e"
+      "source_cover_sha256": "efa5a3560e51b31ede1ed2fdec89cdc5aa250f08bd8c2b0ccbc15c525cd63d1e"
     },
     {
       "number": 7,
@@ -69,7 +69,7 @@
         2048
       ],
       "source_cover": "book07/images-print/cover-front.png",
-      "source_cover_sha256": "4a44e170f6ab847a096ca462cbca34bcb5ee0fc93946f703b70e6bf6a26e9d17"
+      "source_cover_sha256": "74389e2a40e31db7b2a5c3774117b3a34bf121c67ca755784293bf08f012d013"
     },
     {
       "number": 8,
@@ -79,7 +79,7 @@
         2048
       ],
       "source_cover": "book08/images-print/cover-front.png",
-      "source_cover_sha256": "10046bcc4547cf094dd7bcfe9bdf40f7756fa578a8d01d3c0c7cc2ff7c43425f"
+      "source_cover_sha256": "5c752015ea7654f195d89e1a01640bd8be9f31a5a7c221b98bf14a0dc8065ec0"
     },
     {
       "number": 9,
@@ -89,7 +89,7 @@
         2048
       ],
       "source_cover": "book09/images-print/cover-front.png",
-      "source_cover_sha256": "e8ea1b7dc0472f6c660c7dd01ab13be333486f8c95cc01eead403738c62be9ca"
+      "source_cover_sha256": "879ef61c3326cff8c7703e440d599c4cc2ae9e684217e5ab93c89450e7c88058"
     },
     {
       "number": 10,
@@ -99,7 +99,7 @@
         2048
       ],
       "source_cover": "book10/images-print/cover-front.png",
-      "source_cover_sha256": "bb034de5f26f761b56da79216974f152c3b72a995e806918c0e17bea8a818ab6"
+      "source_cover_sha256": "3940df4cfbbec3b7ee725642322a534a2acf5a4e5341305e984d562648c17184"
     },
     {
       "number": 11,
@@ -109,7 +109,7 @@
         2048
       ],
       "source_cover": "book11/images-print/cover-front.png",
-      "source_cover_sha256": "5c0e5a3677c2aa111b1aebbbf055bcec73712603d45e34758b739e8931b4c616"
+      "source_cover_sha256": "0c1c89d9722c3fdcd528a4baa0a24b9a1caea5c03c06bcd6529ada932d871987"
     },
     {
       "number": 12,
@@ -119,7 +119,7 @@
         2048
       ],
       "source_cover": "book12/images-print/cover-front.png",
-      "source_cover_sha256": "1434566883125b8e69c216f089454b8c8c8bd6b4b1b167b432ab959001535cc8"
+      "source_cover_sha256": "56158847f6b4a2ef898fb45f7ec332c43f33f130e97834380382926c7fca5300"
     },
     {
       "number": 13,
@@ -129,7 +129,7 @@
         2048
       ],
       "source_cover": "book13/images-print/cover-front.png",
-      "source_cover_sha256": "350e72d3ee8b2e32a3a1c90543fc022316810dda62c2150c89df3e51164055b9"
+      "source_cover_sha256": "597c77122486d8f7b0066a3498f1811861e143a658a5b9d8fb811482d5533322"
     },
     {
       "number": 14,
@@ -139,7 +139,7 @@
         2048
       ],
       "source_cover": "book14/images-print/cover-front.png",
-      "source_cover_sha256": "475bd55bbc1cdcfd4cc340a28a4e5031b7bf8154787e8a75b9b4ad438db0941b"
+      "source_cover_sha256": "b8e1071124557985149e77557890b1b7dd7ae78b51d3616dbfe091cbe5961fef"
     },
     {
       "number": 15,
@@ -149,7 +149,7 @@
         2048
       ],
       "source_cover": "book15/images-print/cover-front.png",
-      "source_cover_sha256": "ce1482381340edada7216a240b78cb8e3b40418718a6b7f4f46da1415a5f8477"
+      "source_cover_sha256": "657c40a16551323520b538e4737d9ed52a19e592d74e3a9cd4221f000030583a"
     },
     {
       "number": 16,
@@ -159,7 +159,7 @@
         2048
       ],
       "source_cover": "book16/images-print/cover-front.png",
-      "source_cover_sha256": "86531a58943da2a2b5c282106b20a9e93f8f4d1f5c69f978dab2813a3ebb585e"
+      "source_cover_sha256": "96c034fd052f1a3b5c9c1977608e58c9bdb2deb92d4f6f379eee986674d66c25"
     },
     {
       "number": 17,
@@ -169,7 +169,7 @@
         2048
       ],
       "source_cover": "book17/images-print/cover-front.png",
-      "source_cover_sha256": "3a0e1eeee0aa17ca2ac825ba9876b59258fb39a5757b12e235814652f798707a"
+      "source_cover_sha256": "208c25e0042732d8629dde147eea936f59b555c769350e3837423253b253cb07"
     },
     {
       "number": 18,
@@ -179,7 +179,7 @@
         2048
       ],
       "source_cover": "book18/images-print/cover-front.png",
-      "source_cover_sha256": "9cbf43f01820e822e3166c52715381cf0316e5d119712a419683bff13eb990bd"
+      "source_cover_sha256": "253a63f82d1775e87c25378f2bbbd01be45e163bb9fb594bb2393613392c48c4"
     },
     {
       "number": 19,
@@ -189,7 +189,7 @@
         2048
       ],
       "source_cover": "book19/images-print/cover-front.png",
-      "source_cover_sha256": "0588fd9c41dca83e2e628b84c1c29abf468e70a5395ec3780099c67f26921ddb"
+      "source_cover_sha256": "bfd80c6f62b9c34ddeb5aba23709ea6bbab5b39d247db76f9d0860a25ac9b1e9"
     },
     {
       "number": 20,
@@ -199,7 +199,7 @@
         2048
       ],
       "source_cover": "book20/images-print/cover-front.png",
-      "source_cover_sha256": "fb0b5f68c71224a03f6facc425149f109295d7127365497a4a7f9c6baff2b2f4"
+      "source_cover_sha256": "b55a84d7fb5f68e3c2fabbf8d900c08697678f56f1f3255abb2493a3e99150ae"
     }
   ],
   "images": [
@@ -240,5 +240,5 @@
       ]
     }
   ],
-  "theme_signature": "9a0d7b6ae80ad204b1fc51250a7b57a7d1a65189b95a4adc145e175d2edf5c0c"
+  "theme_signature": "a738b1a3c6499ec5ed2da464808ee27e86a85b8df97f08d985d46ba0246c611d"
 }

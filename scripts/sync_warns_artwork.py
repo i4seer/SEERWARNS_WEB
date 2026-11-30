@@ -9,6 +9,7 @@ from PIL import Image,ImageOps
 ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'.runtime'),str(ROOT.parent/'SEERWORLDS_WEB/.runtime')]
 from bs4 import BeautifulSoup
+from warns_publication import refresh_publication
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def version(p):
     p=p.split('?')[0];return p+'?v='+digest(ROOT/p.lstrip('/'))[:12]
@@ -38,10 +39,11 @@ def sync(source,pages_only=False):
         shutil.copyfile(source/'assets/map.jpg',ROOT/'images/harmon-map.jpg')
         Image.open(ROOT/'images/hero-home.webp').save(ROOT/'images/hero-home.png')
         (ROOT/'data/warns-artwork.json').write_text(json.dumps({'source':str(source),'books':records,'images':globals,'theme_signature':before},indent=2)+'\n',encoding='utf-8')
-        # Edition verification remains the existing record; only artwork fields change.
-        data['artwork_updated']='2026-10-26'
-        data['notes']=re.sub(r'Artwork:.*?Reader copy:', 'Artwork: current source cover-front.png exports refreshed October 26, 2026. Reader copy:',data['notes'])
+        # Saved edition verification is maintained separately from artwork refreshes.
+        data['artwork_updated']='2026-11-30'
+        data['notes']=re.sub(r'Artwork:.*?Reader copy:', 'Artwork: current source cover-front.png exports refreshed November 30, 2026. Reader copy:',data['notes'])
         pub.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    refresh_publication()
     raw=css.read_text(encoding='utf-8');raw=re.sub(r'(/images/[\w/.-]+\.(?:webp|jpg|png))(?:\?v=[\w]+)?',lambda m:version(m[1]) if (ROOT/m[1].lstrip('/')).exists() else m[0],raw);css.write_text(raw,encoding='utf-8',newline='\n')
     assert before==theme_signature(raw),'The Warns theme must remain unchanged'
     for p in ROOT.rglob('*.html'):
