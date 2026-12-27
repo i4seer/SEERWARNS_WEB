@@ -1,20 +1,20 @@
 {
   "verified_on": "2026-11-30",
   "series_url": "https://www.amazon.com/dp/B0H37BK29L?binding=paperback",
-  "notes": "Amazon lists six published titles, The Good Father through The Lawyer Daughter, in Kindle and paperback. Artwork: current source cover-front.png exports refreshed November 30, 2026. Reader copy: images-print/cover-copy.txt. Books 7–20 remain forthcoming.",
+  "notes": "Amazon lists six published titles, The Good Father through The Lawyer Daughter, in Kindle and paperback. Artwork: KDP fronts and print paintings where supplied. Reader copy: images-print/cover-copy.txt. Books 7–20 remain forthcoming.",
   "books": [
     {
       "number": 1,
       "slug": "the-good-father",
       "title": "The Good Father",
       "cover": "/images/web/cover-the-good-father-front.webp",
-      "source_art": "book01/images-print/cover-front.png",
+      "source_art": "book01/kdp-export/the-good-father-cover-front.jpg",
       "source_copy": "book01/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0GT67P253",
       "paperback": "https://www.amazon.com/dp/B0GTYZC2Q1",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },
@@ -23,13 +23,13 @@
       "slug": "the-honest-woman",
       "title": "The Honest Woman",
       "cover": "/images/web/cover-the-honest-woman-front.webp",
-      "source_art": "book02/images-print/cover-front.png",
+      "source_art": "book02/kdp-export/the-honest-woman-cover-front.jpg",
       "source_copy": "book02/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0GXMMDKYL",
       "paperback": "https://www.amazon.com/dp/B0GXPKK1YL",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },
@@ -38,13 +38,13 @@
       "slug": "the-quiet-man",
       "title": "The Quiet Man",
       "cover": "/images/web/cover-the-quiet-man-front.webp",
-      "source_art": "book03/images-print/cover-front.png",
+      "source_art": "book03/kdp-export/the-quiet-man-cover-front.jpg",
       "source_copy": "book03/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0GX38LGBG",
       "paperback": "https://www.amazon.com/dp/B0GY3YB1ZB",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },
@@ -53,13 +53,13 @@
       "slug": "the-loyal-man",
       "title": "The Loyal Man",
       "cover": "/images/web/cover-the-loyal-man-front.webp",
-      "source_art": "book04/images-print/cover-front.png",
+      "source_art": "book04/kdp-export/the-loyal-man-cover-front.jpg",
       "source_copy": "book04/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0HBNGM2D9",
       "paperback": "https://www.amazon.com/dp/B0HBNGX772",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },
@@ -68,13 +68,13 @@
       "slug": "the-tired-mother",
       "title": "The Tired Mother",
       "cover": "/images/web/cover-the-tired-mother-front.webp",
-      "source_art": "book05/images-print/cover-front.png",
+      "source_art": "book05/kdp-export/the-tired-mother-cover-front.jpg",
       "source_copy": "book05/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0HKQ1KVST",
       "paperback": "https://www.amazon.com/dp/B0HKPYGT9Z",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },
@@ -305,7 +305,7 @@
     }
   ],
   "artwork_refreshed_on": "2026-10-22",
-  "artwork_updated": "2026-11-30",
+  "artwork_updated": "2026-12-27",
   "series_links": {
     "kindle": "https://www.amazon.com/dp/B0H37BK29L?binding=kindle_edition",
     "paperback": "https://www.amazon.com/dp/B0H37BK29L?binding=paperback"

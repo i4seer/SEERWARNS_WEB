@@ -1,55 +1,75 @@
 {
-  "source": "C:\\SEERWARNS",
+  "source": "C:\\SeerPress\\SEERWARNS",
   "books": [
     {
       "number": 1,
       "cover": "/images/web/cover-the-good-father-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book01/images-print/cover-front.png",
-      "source_cover_sha256": "81a192239c8e0a8c079b86970b6f08cfcfc45638981b5cbea95cfd7ea7b03306"
+      "source_cover": "book01/kdp-export/the-good-father-cover-front.jpg",
+      "source_cover_sha256": "b7db74980c3a8cb580acb64899e217875c5e3ca6b8c28bc5a9e06b61587635cb",
+      "full_cover": "/images/cover-the-good-father-front.jpg",
+      "scene": "/images/web/scene-the-good-father.webp",
+      "source_scene": "book01/images-print/background.png",
+      "source_scene_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec"
     },
     {
       "number": 2,
       "cover": "/images/web/cover-the-honest-woman-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book02/images-print/cover-front.png",
-      "source_cover_sha256": "faddda360c1942ea2886aaf3f64fa3824091ae21c11cfd411761b0f6c282ad8d"
+      "source_cover": "book02/kdp-export/the-honest-woman-cover-front.jpg",
+      "source_cover_sha256": "7d939b88db785eb66f5990d4343b45e6c81c9f4121d84fd3d326c50365b8b954",
+      "full_cover": "/images/cover-the-honest-woman-front.jpg",
+      "scene": "/images/web/scene-the-honest-woman.webp",
+      "source_scene": "book02/images-print/background.png",
+      "source_scene_sha256": "ffdaa7510ab0a07ba200ed0e84e1cbc520be445b7dfe491b577dbf8191df4c79"
     },
     {
       "number": 3,
       "cover": "/images/web/cover-the-quiet-man-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book03/images-print/cover-front.png",
-      "source_cover_sha256": "3eb8f39d1f6d54e327002986d3e48c905f5590059a08910c35f0db07ed7b1cf2"
+      "source_cover": "book03/kdp-export/the-quiet-man-cover-front.jpg",
+      "source_cover_sha256": "6cca426abec9bb52ea6499e436384cdb4d66d5b54b3446766a3ae3d5f2adf541",
+      "full_cover": "/images/cover-the-quiet-man-front.jpg",
+      "scene": "/images/web/scene-the-quiet-man.webp",
+      "source_scene": "book03/images-print/background.png",
+      "source_scene_sha256": "39335985e2637ccc497b1a6633340b8d34035926ca4018a420a77dc82265b9e3"
     },
     {
       "number": 4,
       "cover": "/images/web/cover-the-loyal-man-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book04/images-print/cover-front.png",
-      "source_cover_sha256": "837ede22a3b35135f9f31975234150e6ad7b41a609ff426d1258a2032672535c"
+      "source_cover": "book04/kdp-export/the-loyal-man-cover-front.jpg",
+      "source_cover_sha256": "744294050faf125a82dd161bc24502872b54092783a81fab44c94008a9ac1e4b",
+      "full_cover": "/images/cover-the-loyal-man-front.jpg",
+      "scene": "/images/web/scene-the-loyal-man.webp",
+      "source_scene": "book04/images-print/background.png",
+      "source_scene_sha256": "fc419c4cefe4fb9ab1abcd29bc4a5b5b4abacae751b26556bd31b3316c063a37"
     },
     {
       "number": 5,
       "cover": "/images/web/cover-the-tired-mother-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book05/images-print/cover-front.png",
-      "source_cover_sha256": "7761f7faa43f0a2a0f52eb0e77ba1374868cd3e85650eb76f05dde9266f0f1c6"
+      "source_cover": "book05/kdp-export/the-tired-mother-cover-front.jpg",
+      "source_cover_sha256": "6a0284d479490dce4ec83b746667e255c4c39c6d4cf18babaf44393b521842e3",
+      "full_cover": "/images/cover-the-tired-mother-front.jpg",
+      "scene": "/images/web/scene-the-tired-mother.webp",
+      "source_scene": "book05/images-print/background.png",
+      "source_scene_sha256": "172f58e338e8edeafb5c3436543db357d73209ac23b0a4d82854b7b92f88ab64"
     },
     {
       "number": 6,
@@ -205,29 +225,29 @@
   "images": [
     {
       "asset": "/images/hero-home.webp",
-      "source": "book01/images-print/background-art-master.png",
-      "source_sha256": "49b204afe73d1e6e9a92ec1e163cad5a723fedb3288d787a5bcc3be7ab9f3b96",
+      "source": "book01/images-print/background.png",
+      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
       "size": [
-        1755,
-        896
+        1920,
+        1080
       ]
     },
     {
       "asset": "/images/hero-sub.webp",
-      "source": "assets/author.png",
-      "source_sha256": "bedafee1a604e579182d26e7d5001b3cef82a12baa56271cab10463966cd8fef",
+      "source": "book03/images-print/background.png",
+      "source_sha256": "39335985e2637ccc497b1a6633340b8d34035926ca4018a420a77dc82265b9e3",
       "size": [
         1920,
-        720
+        750
       ]
     },
     {
       "asset": "/images/about-scene.webp",
-      "source": "assets/author.png",
-      "source_sha256": "bedafee1a604e579182d26e7d5001b3cef82a12baa56271cab10463966cd8fef",
+      "source": "book01/images-print/background.png",
+      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
       "size": [
-        1600,
-        1000
+        1400,
+        920
       ]
     },
     {
@@ -238,7 +258,34 @@
         1800,
         1200
       ]
+    },
+    {
+      "asset": "/images/hero-home.png",
+      "source": "book01/images-print/background.png",
+      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "asset": "/assets/seer-collections/seer-warns-20261026.webp",
+      "source": "book01/images-print/background.png",
+      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "size": [
+        1200,
+        750
+      ]
+    },
+    {
+      "asset": "/assets/seer-collections/seer-warns-20261022.webp",
+      "source": "book01/images-print/background.png",
+      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "size": [
+        1200,
+        750
+      ]
     }
   ],
-  "theme_signature": "a738b1a3c6499ec5ed2da464808ee27e86a85b8df97f08d985d46ba0246c611d"
+  "legacy_source": "C:\\SEERWARNS"
 }

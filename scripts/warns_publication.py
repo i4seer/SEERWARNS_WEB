@@ -40,6 +40,15 @@ def refresh_publication():
         f'{count} Seer Warns novels are available in Kindle and paperback. '
         'Each story stands alone, so you can start with any warning.'
     )
+    shelf = home.select_one('.cover-showcase')
+    shelf.clear()
+    for book in published:
+        title = escape(book['title'])
+        width, height = book['web_cover_size']
+        shelf.append(fragment(f"""<a class="cover-tile" href="/books/{book['slug']}/">
+<img src="{book['cover']}" width="{width}" height="{height}" alt="" loading="lazy"/>
+<small>Book {book['number']:02}</small><span>{title}</span></a>"""))
+    home.select_one('.hero-copy .tagline').string = copy['the-good-father']['warning']
     for link in home.select('a[href="/books/"]'):
         if 'Browse all twenty' in link.get_text():
             link.string = 'Browse the published books'
@@ -64,7 +73,7 @@ def refresh_publication():
         title = escape(book['title'])
         book_list.append(fragment(f'''<article class="book-row">
 <a class="book-card-link" href="/books/{book['slug']}/" aria-label="View details for {title}"></a>
-<div class="cover"><img src="{book['cover']}" width="1280" height="2048" alt="{title} cover"/></div>
+<div class="cover"><img src="{book['cover']}" width="{book['web_cover_size'][0]}" height="{book['web_cover_size'][1]}" alt="{title} cover"/></div>
 <div class="info"><p class="eyebrow">{escape(c['eyebrow'])}</p><h3>{title}</h3>
 <p class="who">{escape(c['who'])}</p><p class="blurb">{escape(c['blurb'])}</p>
 <p class="warning">{escape(c['warning'])}</p></div>
@@ -82,6 +91,29 @@ def refresh_publication():
     for book in data['books']:
         path = ROOT / 'books' / book['slug'] / 'index.html'
         page = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+        c = copy[book['slug']]
+        jacket = c.get('jacket')
+        cover = page.select_one('.warns-book-cover')
+        if cover.parent.name != 'a':
+            cover.wrap(page.new_tag('a', href=f'/images/cover-{book["slug"]}-front.jpg',
+                                    attrs={'aria-label': f'View full cover of {book["title"]}'}))
+        if jacket:
+            hero = page.select_one('.warns-book-hero')
+            hero['style'] = f"--warns-scene:url('/images/web/scene-{book['slug']}.webp')"
+            hero.select_one('.lede').string = jacket['tagline']
+            page.select_one('.warns-book-title').string = c['who'].split(' · ')[0]
+            page.select_one('.warns-book-tagline').string = jacket['subhead']
+            page.select_one('.warns-story-closing').string = jacket['closing']
+            for selector, paragraphs in [('.warns-story-hook', jacket['hook'].splitlines()),
+                                          ('.warns-story-copy', jacket['body'].split('\n\n'))]:
+                section = page.select_one(selector)
+                section.clear()
+                for paragraph in filter(None, paragraphs):
+                    element = page.new_tag('p')
+                    element.string = paragraph
+                    section.append(element)
+            for meta in page.select('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'):
+                meta['content'] = book['title'] + '. ' + jacket['tagline']
         actions = page.select_one('.warns-book-actions')
         actions.clear()
         available = book['status'] == 'published'
@@ -139,7 +171,6 @@ def refresh_publication():
         update = news.new_tag('p', attrs={'data-cover-update': ''})
         intro.append(update)
     update.string = (
-        f'All {len(data["books"])} book covers have been refreshed. '
         f'The Amazon series listings confirm {count} Kindle editions and {count} paperbacks.'
     )
     grid = news.select_one('.warns-release-grid')
@@ -148,7 +179,7 @@ def refresh_publication():
         title = escape(book['title'])
         grid.append(fragment(f'''<article class="warns-release-card">
 <a class="warns-release-cover" href="/books/{book['slug']}/"><img src="{book['cover']}"
-alt="{title} cover" width="1280" height="2048" loading="lazy"/></a>
+alt="{title} cover" width="{book['web_cover_size'][0]}" height="{book['web_cover_size'][1]}" loading="lazy"/></a>
 <div><p class="eyebrow">Book {book['number']} · Published</p>
 <h3><a href="/books/{book['slug']}/">{title}</a></h3><p>{escape(copy[book['slug']]['warning'])}</p>
 <div class="warns-release-links">{purchase_links(book, '')}</div></div></article>'''))
