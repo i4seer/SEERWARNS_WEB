@@ -83,13 +83,13 @@
       "slug": "the-lawyer-daughter",
       "title": "The Lawyer Daughter",
       "cover": "/images/web/cover-the-lawyer-daughter-front.webp",
-      "source_art": "book06/images-print/cover-front.png",
+      "source_art": "book06/kdp-export/the-lawyer-daughter-cover-front.jpg",
       "source_copy": "book06/images-print/cover-copy.txt",
       "kindle": "https://www.amazon.com/dp/B0HKWV9QF7",
       "paperback": "https://www.amazon.com/dp/B0HKZRCCYP",
       "web_cover_size": [
         1280,
-        2048
+        1976
       ],
       "status": "published"
     },

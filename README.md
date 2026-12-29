@@ -15,3 +15,8 @@ Harmon, People and Places share `/people-and-places/`, with jump links to each s
 The website uses the painted jackets for Books 1–5 and the existing covers for the rest of the series. The published shelf follows the saved Kindle and paperback listings in `publication-sources.json`. Each of the first five book pages uses its own print painting and jacket text. The home page features the diner from *The Good Father*.
 
 Run `python scripts/sync_warns_artwork.py` with Pillow and beautifulsoup4 installed. The source defaults to `C:/SeerPress/SEERWARNS`. For each available `bookNN/kdp-export/<slug>-cover-front.jpg`, the script copies the full-size JPEG, makes a WebP cover, and imports `images-print/background.png` and `images-print/cover-copy.txt`. Books awaiting new art retain their existing files. Use `--pages-only` to rebuild from the saved records. Edition verification is maintained separately from artwork.
+
+
+## Current cover refresh — December 29, 2026
+
+Books now live under `C:/SeerPress`; this website is in `C:/SeerPress_Web/SEERWARNS_WEB`. Run `python scripts/refresh_covers.py` (Pillow required) to import the current KDP front JPEGs and `images-print/background.png` paintings. This artwork-only command keeps reader copy, publication status, Amazon links, navigation and the existing theme. It records exact source paths, hashes and retained editions in `data/cover-refresh.json`; books without new exports retain their earlier artwork. The new command supersedes the older source-refresh paths below. A normal page build still uses saved local artwork. No Git or deployment actions.

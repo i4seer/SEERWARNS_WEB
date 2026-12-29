@@ -1,0 +1,307 @@
+{
+  "refreshed_at": "2026-12-29T10:10:08.758057-05:00",
+  "source": "C:\\SeerPress\\SEERWARNS",
+  "series": "seer-warns",
+  "updated_books": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "retained_books_without_new_exports": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "assets": [
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\kdp-export\\the-good-father-cover-front.jpg",
+      "source_sha256": "2f9445d3115f42862dfb6ac23ec8ec90cc90bdc0e19ae22fc96f8243a633a562",
+      "asset": "assets/seer-collections/covers/seer-warns.webp",
+      "sha256": "9b90e3c800cb03adfd523abf1361f0d05c76b1cedbd54a470e162ae98576fd81",
+      "size": [
+        400,
+        618
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "assets/seer-collections/seer-warns-20261022.webp",
+      "sha256": "c06340350c0f3c531596b7f64c7ba385ecb7520952ebe0af717f6881377e9104",
+      "size": [
+        1200,
+        750
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "assets/seer-collections/seer-warns-20261026.webp",
+      "sha256": "c06340350c0f3c531596b7f64c7ba385ecb7520952ebe0af717f6881377e9104",
+      "size": [
+        1200,
+        750
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "images/about-scene.webp",
+      "sha256": "133c3d087b0290e66c0870cd056ef6d97f381bc00f1ef39f3975d70aced47323",
+      "size": [
+        1400,
+        920
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\kdp-export\\the-good-father-cover-front.jpg",
+      "source_sha256": "2f9445d3115f42862dfb6ac23ec8ec90cc90bdc0e19ae22fc96f8243a633a562",
+      "asset": "images/cover-the-good-father-front.jpg",
+      "sha256": "2f9445d3115f42862dfb6ac23ec8ec90cc90bdc0e19ae22fc96f8243a633a562",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book02\\kdp-export\\the-honest-woman-cover-front.jpg",
+      "source_sha256": "38d22e41376479557a975472ad7302f4e0f2c9b8ef04a0faf7214c86c5954e16",
+      "asset": "images/cover-the-honest-woman-front.jpg",
+      "sha256": "38d22e41376479557a975472ad7302f4e0f2c9b8ef04a0faf7214c86c5954e16",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book04\\kdp-export\\the-loyal-man-cover-front.jpg",
+      "source_sha256": "7d6ea51db7cd49324f797c8011865853108f250ec9faa64c9495d0001b8e6439",
+      "asset": "images/cover-the-loyal-man-front.jpg",
+      "sha256": "7d6ea51db7cd49324f797c8011865853108f250ec9faa64c9495d0001b8e6439",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book03\\kdp-export\\the-quiet-man-cover-front.jpg",
+      "source_sha256": "8730c4d2f46a290053e81c8c63ace89309336cb034f89296c8f5300e9c1e6d9c",
+      "asset": "images/cover-the-quiet-man-front.jpg",
+      "sha256": "8730c4d2f46a290053e81c8c63ace89309336cb034f89296c8f5300e9c1e6d9c",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book05\\kdp-export\\the-tired-mother-cover-front.jpg",
+      "source_sha256": "be235d345e8494466a82c1e2e8f769f892b4ea22d9d2faa765e2d19e64a44f0a",
+      "asset": "images/cover-the-tired-mother-front.jpg",
+      "sha256": "be235d345e8494466a82c1e2e8f769f892b4ea22d9d2faa765e2d19e64a44f0a",
+      "size": [
+        1600,
+        2470
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "images/hero-home.png",
+      "sha256": "d3b2643f6c7ad8d5ea41bcc98e759df790f9b618f9c9e67343f57f91ec0778a3",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "images/hero-home.webp",
+      "sha256": "917b6ca11ab4f2c1ef555b34e1fc9a92953b8d31526d6334d35c51d49893208a",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book03\\images-print\\background.png",
+      "source_sha256": "39335985e2637ccc497b1a6633340b8d34035926ca4018a420a77dc82265b9e3",
+      "asset": "images/hero-sub.webp",
+      "sha256": "c043922c207685c17c35cb6289234e02ffd21dd11cc30fc04b6d22a6d2808a4c",
+      "size": [
+        1920,
+        750
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\kdp-export\\the-good-father-cover-front.jpg",
+      "source_sha256": "2f9445d3115f42862dfb6ac23ec8ec90cc90bdc0e19ae22fc96f8243a633a562",
+      "asset": "images/web/cover-the-good-father-front.webp",
+      "sha256": "c4e0886f539470e8963f295629502718ef8e2033088a11362cf30e832c678bdf",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book02\\kdp-export\\the-honest-woman-cover-front.jpg",
+      "source_sha256": "38d22e41376479557a975472ad7302f4e0f2c9b8ef04a0faf7214c86c5954e16",
+      "asset": "images/web/cover-the-honest-woman-front.webp",
+      "sha256": "bc6617bd7d28178f81a9d11614ab7e555a52e1a70e2415b49f643ab325d1514c",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 6,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book06\\kdp-export\\the-lawyer-daughter-cover-front.jpg",
+      "source_sha256": "bf971890e2f763ceac8dd60b0f34bd8e647200c6455f3b057a7e9037532670a0",
+      "asset": "images/web/cover-the-lawyer-daughter-front.webp",
+      "sha256": "c2062cf8cca7acfb95dd7c19acd3248d2a4f2d742ea239016ff62add667224d7",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book04\\kdp-export\\the-loyal-man-cover-front.jpg",
+      "source_sha256": "7d6ea51db7cd49324f797c8011865853108f250ec9faa64c9495d0001b8e6439",
+      "asset": "images/web/cover-the-loyal-man-front.webp",
+      "sha256": "2fff7b576c45b6fbbb371fcbfe1e8d2204069757554b69a76310d2608924155b",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book03\\kdp-export\\the-quiet-man-cover-front.jpg",
+      "source_sha256": "8730c4d2f46a290053e81c8c63ace89309336cb034f89296c8f5300e9c1e6d9c",
+      "asset": "images/web/cover-the-quiet-man-front.webp",
+      "sha256": "17022915ced8c249967a90f9cc93f974777784fc3408ee8ab4eef7420f1d01c9",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "cover",
+      "source": "C:\\SeerPress\\SEERWARNS\\book05\\kdp-export\\the-tired-mother-cover-front.jpg",
+      "source_sha256": "be235d345e8494466a82c1e2e8f769f892b4ea22d9d2faa765e2d19e64a44f0a",
+      "asset": "images/web/cover-the-tired-mother-front.webp",
+      "sha256": "91ea193db84c00a79ab7860bfea82102ff303fe4bc8dafc2b768f03e1552469c",
+      "size": [
+        1280,
+        1976
+      ]
+    },
+    {
+      "book": 1,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book01\\images-print\\background.png",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
+      "asset": "images/web/scene-the-good-father.webp",
+      "sha256": "b2e40b8cc222ac5ebc48480d56c89dfd069cccdbbd87c87860a32ae6c19f1915",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "book": 2,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book02\\images-print\\background.png",
+      "source_sha256": "be7f27ebfc1ef2974fa1531e820658f16eeb9f8249826502010027ff15a410f8",
+      "asset": "images/web/scene-the-honest-woman.webp",
+      "sha256": "0f37eb3528bec6cb6c59921bd64f21299151726ea50824c6459785eaad01bade",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "book": 4,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book04\\images-print\\background.png",
+      "source_sha256": "bde4f4fa10280d636fc763480e8a5fd8372f54fd65521ab6bcc4c0e1ce5bd14f",
+      "asset": "images/web/scene-the-loyal-man.webp",
+      "sha256": "df2ca93c48e3add3570ee1c7a695648053297ef257bcbe962d5b563c578c5b3b",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "book": 3,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book03\\images-print\\background.png",
+      "source_sha256": "39335985e2637ccc497b1a6633340b8d34035926ca4018a420a77dc82265b9e3",
+      "asset": "images/web/scene-the-quiet-man.webp",
+      "sha256": "443f864762b8e31d0e40f92c7e51b5535f0d33bd7e44fb77c1e93f2ddeed1d5a",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "book": 5,
+      "kind": "scene",
+      "source": "C:\\SeerPress\\SEERWARNS\\book05\\images-print\\background.png",
+      "source_sha256": "172f58e338e8edeafb5c3436543db357d73209ac23b0a4d82854b7b92f88ab64",
+      "asset": "images/web/scene-the-tired-mother.webp",
+      "sha256": "0bf7ebf43283bb0067244befd38d6ca6fdbf51983611964c8ccb2c8d8e1607c3",
+      "size": [
+        1600,
+        900
+      ]
+    }
+  ]
+}

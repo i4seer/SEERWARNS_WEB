@@ -9,11 +9,11 @@
         1976
       ],
       "source_cover": "book01/kdp-export/the-good-father-cover-front.jpg",
-      "source_cover_sha256": "b7db74980c3a8cb580acb64899e217875c5e3ca6b8c28bc5a9e06b61587635cb",
+      "source_cover_sha256": "2f9445d3115f42862dfb6ac23ec8ec90cc90bdc0e19ae22fc96f8243a633a562",
       "full_cover": "/images/cover-the-good-father-front.jpg",
       "scene": "/images/web/scene-the-good-father.webp",
       "source_scene": "book01/images-print/background.png",
-      "source_scene_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec"
+      "source_scene_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2"
     },
     {
       "number": 2,
@@ -23,11 +23,11 @@
         1976
       ],
       "source_cover": "book02/kdp-export/the-honest-woman-cover-front.jpg",
-      "source_cover_sha256": "7d939b88db785eb66f5990d4343b45e6c81c9f4121d84fd3d326c50365b8b954",
+      "source_cover_sha256": "38d22e41376479557a975472ad7302f4e0f2c9b8ef04a0faf7214c86c5954e16",
       "full_cover": "/images/cover-the-honest-woman-front.jpg",
       "scene": "/images/web/scene-the-honest-woman.webp",
       "source_scene": "book02/images-print/background.png",
-      "source_scene_sha256": "ffdaa7510ab0a07ba200ed0e84e1cbc520be445b7dfe491b577dbf8191df4c79"
+      "source_scene_sha256": "be7f27ebfc1ef2974fa1531e820658f16eeb9f8249826502010027ff15a410f8"
     },
     {
       "number": 3,
@@ -37,7 +37,7 @@
         1976
       ],
       "source_cover": "book03/kdp-export/the-quiet-man-cover-front.jpg",
-      "source_cover_sha256": "6cca426abec9bb52ea6499e436384cdb4d66d5b54b3446766a3ae3d5f2adf541",
+      "source_cover_sha256": "8730c4d2f46a290053e81c8c63ace89309336cb034f89296c8f5300e9c1e6d9c",
       "full_cover": "/images/cover-the-quiet-man-front.jpg",
       "scene": "/images/web/scene-the-quiet-man.webp",
       "source_scene": "book03/images-print/background.png",
@@ -51,11 +51,11 @@
         1976
       ],
       "source_cover": "book04/kdp-export/the-loyal-man-cover-front.jpg",
-      "source_cover_sha256": "744294050faf125a82dd161bc24502872b54092783a81fab44c94008a9ac1e4b",
+      "source_cover_sha256": "7d6ea51db7cd49324f797c8011865853108f250ec9faa64c9495d0001b8e6439",
       "full_cover": "/images/cover-the-loyal-man-front.jpg",
       "scene": "/images/web/scene-the-loyal-man.webp",
       "source_scene": "book04/images-print/background.png",
-      "source_scene_sha256": "fc419c4cefe4fb9ab1abcd29bc4a5b5b4abacae751b26556bd31b3316c063a37"
+      "source_scene_sha256": "bde4f4fa10280d636fc763480e8a5fd8372f54fd65521ab6bcc4c0e1ce5bd14f"
     },
     {
       "number": 5,
@@ -65,7 +65,7 @@
         1976
       ],
       "source_cover": "book05/kdp-export/the-tired-mother-cover-front.jpg",
-      "source_cover_sha256": "6a0284d479490dce4ec83b746667e255c4c39c6d4cf18babaf44393b521842e3",
+      "source_cover_sha256": "be235d345e8494466a82c1e2e8f769f892b4ea22d9d2faa765e2d19e64a44f0a",
       "full_cover": "/images/cover-the-tired-mother-front.jpg",
       "scene": "/images/web/scene-the-tired-mother.webp",
       "source_scene": "book05/images-print/background.png",
@@ -76,10 +76,10 @@
       "cover": "/images/web/cover-the-lawyer-daughter-front.webp",
       "size": [
         1280,
-        2048
+        1976
       ],
-      "source_cover": "book06/images-print/cover-front.png",
-      "source_cover_sha256": "efa5a3560e51b31ede1ed2fdec89cdc5aa250f08bd8c2b0ccbc15c525cd63d1e"
+      "source_cover": "book06/kdp-export/the-lawyer-daughter-cover-front.jpg",
+      "source_cover_sha256": "bf971890e2f763ceac8dd60b0f34bd8e647200c6455f3b057a7e9037532670a0"
     },
     {
       "number": 7,
@@ -226,7 +226,7 @@
     {
       "asset": "/images/hero-home.webp",
       "source": "book01/images-print/background.png",
-      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
       "size": [
         1920,
         1080
@@ -244,7 +244,7 @@
     {
       "asset": "/images/about-scene.webp",
       "source": "book01/images-print/background.png",
-      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
       "size": [
         1400,
         920
@@ -262,7 +262,7 @@
     {
       "asset": "/images/hero-home.png",
       "source": "book01/images-print/background.png",
-      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
       "size": [
         1920,
         1080
@@ -271,7 +271,7 @@
     {
       "asset": "/assets/seer-collections/seer-warns-20261026.webp",
       "source": "book01/images-print/background.png",
-      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
       "size": [
         1200,
         750
@@ -280,7 +280,7 @@
     {
       "asset": "/assets/seer-collections/seer-warns-20261022.webp",
       "source": "book01/images-print/background.png",
-      "source_sha256": "eb1d6f48075dc84c3f8bf4b95456fb2151f339bb0b99fd1e99c9e94e255151ec",
+      "source_sha256": "5af49a476cacb51742c85a6993958c66fe97cf68c0d44111d5a5c932a16087d2",
       "size": [
         1200,
         750
